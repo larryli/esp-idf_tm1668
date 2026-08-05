@@ -41,7 +41,7 @@ jobs:
             idf_target: esp32c6
     container: espressif/idf:${{ matrix.idf_ver }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: tm1668
           submodules: 'true'

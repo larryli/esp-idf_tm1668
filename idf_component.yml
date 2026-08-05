@@ -1,6 +1,8 @@
 description: TM1668/TM1638 display driver component
 url: https://github.com/larryli/esp-idf_tm1668
 repository: https://github.com/larryli/esp-idf_tm1668.git
+documentation: https://github.com/larryli/esp-idf_tm1668
+issues: https://github.com/larryli/esp-idf_tm1668/issues
 license: 'MIT'
 dependencies:
   idf: '>=5.0'
